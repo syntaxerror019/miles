@@ -1,65 +1,70 @@
-/* Dark Mode Styles */
-@media (prefers-color-scheme: dark) {
-  body {
-    background-color: #121212;
-    color: #e0e0e0;
-  }
+/* Dark mode styles, activated by adding the `.dark` class to <html>. */
+html.dark {
+  color-scheme: dark;
+}
 
-  .bg-gray-50 {
-    background-color: #171717;
-    color: #e0e0e0;
-  }
+html.dark body {
+  background-color: #121212;
+  color: #e0e0e0;
+}
 
-  .text-gray-500 {
-    color: #aaaaaa;
-  }
+html.dark .bg-gray-50 {
+  background-color: #171717;
+  color: #e0e0e0;
+}
 
-  .text-gray-600 {
-    color: #aaaaaa;
-  }
+html.dark .bg-gray-100 {
+  background-color: #1a1a1a;
+}
 
-  .text-gray-700 {
-    color: #aaaaaa;
-  }
+html.dark .bg-gray-200 {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
 
-  a {
-    color: #a1a1a1;
-  }
+html.dark .text-gray-500,
+html.dark .text-gray-600,
+html.dark .text-gray-700 {
+  color: #aaaaaa;
+}
 
-  .post-content p {
-    color: #e0e0e0 !important;
-  }
+html.dark a {
+  color: #a1a1a1;
+}
 
-  .border-gray-300 {
-    border-color: #333;
-  }
+html.dark .post-content p {
+  color: #e0e0e0 !important;
+}
 
-  a:hover {
-    color: #ffffff;
-    transition: 0.3s ease;
-  }
+html.dark .border-gray-300 {
+  border-color: #333;
+}
 
-  hr {
-    border-top: 1px solid #333;
-  }
+html.dark a:hover {
+  color: #ffffff;
+  transition: 0.3s ease;
+}
 
-  button:not(.button-no-bg):not(#hamburger) {
-    background-color: #333 !important;
-    color: white !important;
-  }
+html.dark hr {
+  border-top: 1px solid #333;
+}
 
-  button:not(.button-no-bg):not(#hamburger):hover {
-    background-color: #444 !important;
-    color: white !important;
-  }
+html.dark button:not(.button-no-bg):not(#hamburger) {
+  background-color: #333 !important;
+  color: white !important;
+}
 
-  .button-no-bg,
-  #hamburger {
-    background-color: transparent !important;
-    color: white !important;
-  }
+html.dark button:not(.button-no-bg):not(#hamburger):hover {
+  background-color: #444 !important;
+  color: white !important;
+}
 
-  img[src="/img/miles-logo.png"] {
-    filter: invert(1);
-  }
+html.dark .button-no-bg,
+html.dark #hamburger {
+  background-color: transparent !important;
+  color: white !important;
+}
+
+html.dark img[src="/img/miles-logo.png"] {
+  filter: invert(1);
 }

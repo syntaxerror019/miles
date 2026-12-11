@@ -1,12 +1,18 @@
-<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-
 <script>
-document.addEventListener("DOMContentLoaded", () => {
-    if (localStorage.getItem("dark-mode") === "enabled") {
-        document.head.appendChild(Object.assign(document.createElement('link'), { id: 'dark-mode-css', rel: 'stylesheet', href: '/css/dark-mode.css' }));
+  (function () {
+    var dark = false;
+    try {
+      var saved = localStorage.getItem("dark-mode");
+      dark = saved ? saved === "enabled" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    } catch (error) {
+      dark = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)").matches : false;
     }
-});
+    document.documentElement.classList.toggle("dark", dark);
+  })();
 </script>
+
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<script src="/js/theme.js" defer></script>
 
 {{ $scripts := resources.Get "scripts.js" }}
 {{ if $scripts }}
