@@ -28,7 +28,7 @@ logo  = "img/miles-logo.png"
 [[menu]]
   text        = "Uptime"
   description = "View in-demand service status."
-  link        = "https://uptime.mileshilliard.com/status/uptime"
+  link        = "https://uptime-countapi.mileshilliard.com"
   target      = "_self"
 
 [button]
