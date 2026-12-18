@@ -8,8 +8,7 @@ draft: false
 
 ---
 
-<div style="text-align:center; font-size:1.5em; margin: 0.5em 0 0.25em 0;"><strong>🎄 Xmas Post! (Last post of 2026) 🎄</strong></div>
-<div style="text-align:center; font-size:0.95em; margin: 0 0 1em 0; opacity: 0.85;"><em>Happy holidays to everyone, whether you celebrate Christmas or not.</em></div>
+<div style="text-align:center; font-size:1.5em; margin: 0.5em 0 0.25em 0;"><strong>Last post of 2026</strong></div>
 
 <div id="xmas-snow" aria-hidden="true"></div>
 <style>
