@@ -20,6 +20,12 @@ logo  = "img/miles-logo.png"
   target      = "_self"
 
 [[menu]]
+  text        = "CountAPI"
+  description = "View CountAPI stats"
+  link        = "https://countapi.mileshilliard.com"
+  target      = "_self"
+
+[[menu]]
   text        = "Uptime"
   description = "View in-demand service status."
   link        = "https://uptime.mileshilliard.com/status/uptime"
