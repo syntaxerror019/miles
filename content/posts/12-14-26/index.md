@@ -2,13 +2,14 @@
 title: 'Robotics & Engineering - Week of 12/14/26'
 date: 2026-12-17T20:35:29-0500
 tags: ['robotics-blog']
-image: 'inverter-with-wires.webp'
+image: 'final-pcb-top.webp'
 draft: false
 ---
 
 ---
 
-<div style="text-align:center; font-size:1.5em; margin: 0.5em 0 1em 0;"><strong>Last Post of 2026!</strong></div>
+<div style="text-align:center; font-size:1.5em; margin: 0.5em 0 0.25em 0;"><strong>🎄 Xmas Post! (Last post of 2026) 🎄</strong></div>
+<div style="text-align:center; font-size:0.95em; margin: 0 0 1em 0; opacity: 0.85;"><em>Happy holidays to everyone, whether you celebrate Christmas or not.</em></div>
 
 <div id="xmas-snow" aria-hidden="true"></div>
 <style>
@@ -63,7 +64,7 @@ draft: false
 })();
 </script>
 
-This week I split my time between two golf cart upgrades: getting a proper 120V inverter installed and finally bringing the backup alarm back to life.
+This week I split my time between two golf cart improvements: Installing the new 120V inverter and finally bringing the backup alarm to work.
 
 The new inverter showed up on Tuesday. It's a 1000W unit that steps the cart's 72V battery voltage up to 120V AC, which means we can charge laptops, run tools, and do other important things like putting Christmas lights on the car.
 
@@ -71,14 +72,15 @@ The new inverter showed up on Tuesday. It's a 1000W unit that steps the cart's 7
 
  <div style="display:flex">  
     <br>
-        <img onclick="window.location.href=this.src;" style="display: block; margin-left: auto; margin-right: auto; width: 46%; height: auto;" src="/posts/12-14-26/new-golf-cart-inverter.webp"/></img>  
-        <img onclick="window.location.href=this.src;" style="display: block; margin-left: auto; margin-right: auto; width: 46%; height: auto;" src="/posts/12-14-26/inverter-with-wires.webp"/></img>                                                                           
+        <img onclick="window.location.href=this.src;" style="display: block; margin-left: auto; margin-right: auto; width: 20%; height: auto;" src="/posts/12-14-26/new-golf-cart-inverter.webp"/></img>  
+        <img onclick="window.location.href=this.src;" style="display: block; margin-left: auto; margin-right: auto; width: 20%; height: auto;" src="/posts/12-14-26/inverter-with-wires.webp"/></img>        
+                <img onclick="window.location.href=this.src;" style="display: block; margin-left: auto; margin-right: auto; width: 40%; height: auto;" src="/posts/12-14-26/xmas.webp"/></img>                                                                           
     <br>    
 </div> 
 
 <br>
 
-Before wiring it in, I made custom power cables that were long enough to reach cleanly and heavy duty enough to handle the current. I crimped on terminals for the 72V battery side so the connection would be solid and safe under load.
+Before wiring it in, I made custom power cables that were long enough to reach cleanly and heavy duty enough to handle the current. I crimped + soldered on terminals for the 72V battery side so the connection would be solid and safe under load.
 
 <br>
 
@@ -105,7 +107,7 @@ Once the inverter was confirmed working, I moved on to an older golf cart projec
 
 <br>
 
-I started with a simple breadboard prototype. The circuit uses a 74HC14 Schmitt-trigger inverter as a relaxation oscillator: a capacitor charges and discharges through a resistor, and the Schmitt trigger's two thresholds flip the output high and low at a steady interval. That gives a square wave output that turns the alarm on and off about once per second.
+I started with a simple breadboard prototype. The circuit uses a 74HC14 Schmitt-trigger inverter as an oscillator... a capacitor charges and discharges through a resistor, and the Schmitt trigger's two thresholds flip the output high and low at a steady interval. That gives a square wave output that turns the alarm on and off about once per second.
 
 <br>
 
@@ -170,6 +172,9 @@ The second board came out much better. I soldered everything up and ended up wit
 
 After assembling it, I installed it in the car and tested it out. The backup alarm works, which is a nice win for an old project that had been sitting around for a while. Between the inverter and the alarm, the golf cart picked up a couple of solid quality-of-life upgrades this week.
 
+---
+
+-- Warm Greetings from MVTHS Engineering...
 <br>
 
  <div style="display:flex">  
